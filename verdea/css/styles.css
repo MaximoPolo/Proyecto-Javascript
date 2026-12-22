@@ -1,0 +1,70 @@
+:root {
+  --musgo: #2f4a3a;
+  --hoja: #4f7d5a;
+  --brote: #c8d97a;
+  --papel: #f6f7f2;
+  --tinta: #1d2a24;
+  --borde: #d6dccf;
+  --error: #8c2f2f;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Bricolage Grotesque", system-ui, sans-serif; background: var(--papel); color: var(--tinta); line-height: 1.5; }
+h1, h2, h3 { margin: 0; line-height: 1.15; }
+
+.cabecera { background: var(--musgo); color: var(--papel); padding: 2.5rem 1.5rem; display: grid; gap: .25rem; position: relative; }
+.cabecera h1 { font-size: clamp(2.8rem, 9vw, 5.5rem); font-weight: 800; letter-spacing: -.03em; color: var(--brote); }
+.cabecera p { margin: 0; font-size: 1.1rem; }
+.insignia { position: absolute; top: 1.25rem; right: 1.5rem; background: var(--brote); color: var(--musgo); padding: .35rem .9rem; border-radius: 999px; }
+
+.contenedor { max-width: 1200px; margin: 0 auto; padding: 1.5rem; display: grid; grid-template-columns: 1fr 380px; gap: 2rem; align-items: start; }
+h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+
+.herramientas { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: space-between; margin-bottom: 1.25rem; }
+.filtros { display: flex; gap: .5rem; flex-wrap: wrap; }
+.filtro { border: 1px solid var(--musgo); background: transparent; color: var(--musgo); padding: .4rem 1rem; border-radius: 999px; cursor: pointer; text-transform: capitalize; font: inherit; }
+.filtro.activo { background: var(--musgo); color: var(--papel); }
+input { font: inherit; padding: .55rem .75rem; border: 1px solid var(--borde); border-radius: 8px; background: #fff; width: 100%; }
+#buscador { max-width: 280px; }
+
+.catalogo { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+.producto { background: #fff; border: 1px solid var(--borde); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+.producto img { width: 100%; height: 130px; object-fit: cover; }
+.producto-datos { padding: .9rem 1rem 0; flex: 1; }
+.producto-datos h3 { font-size: 1.1rem; }
+.producto-datos p { margin: .35rem 0 0; font-size: .9rem; color: #4a5a50; }
+.producto-datos .stock { font-weight: 600; color: var(--hoja); }
+.producto-datos .stock.agotado { color: var(--error); }
+.producto-pie { display: flex; justify-content: space-between; align-items: center; padding: .9rem 1rem 1rem; }
+
+.boton { background: var(--musgo); color: var(--papel); border: 0; padding: .55rem 1.1rem; border-radius: 8px; cursor: pointer; font: inherit; font-weight: 600; }
+.boton:hover:not(:disabled) { background: var(--hoja); }
+.boton:disabled { opacity: .4; cursor: not-allowed; }
+.boton.secundario { background: var(--brote); color: var(--musgo); }
+.boton.grande { width: 100%; padding: .8rem; font-size: 1.05rem; }
+.enlace { background: none; border: 0; color: var(--error); cursor: pointer; font: inherit; margin-top: .75rem; text-decoration: underline; }
+.enlace:disabled { opacity: .4; cursor: not-allowed; }
+:is(button, input):focus-visible { outline: 3px solid var(--brote); outline-offset: 2px; }
+
+.panel { background: #fff; border: 1px solid var(--borde); border-radius: 12px; padding: 1.25rem; position: sticky; top: 1rem; }
+.lista-carrito { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: .75rem; }
+.item { display: grid; gap: .4rem; padding-bottom: .75rem; border-bottom: 1px solid var(--borde); }
+.item span { display: block; font-size: .85rem; color: #4a5a50; }
+.cantidad { display: flex; align-items: center; gap: .5rem; }
+.cantidad span { min-width: 1.5rem; text-align: center; font-weight: 600; color: var(--tinta); font-size: 1rem; }
+.cantidad button { width: 2rem; height: 2rem; border: 1px solid var(--borde); background: var(--papel); border-radius: 6px; cursor: pointer; font: inherit; }
+.cantidad .quitar { width: auto; margin-left: auto; padding: 0 .7rem; color: var(--error); border-color: var(--error); background: transparent; }
+
+.fila { display: flex; gap: .5rem; margin-bottom: 1rem; }
+.resumen { display: grid; gap: .35rem; margin-bottom: 1rem; }
+.resumen div { display: flex; justify-content: space-between; }
+.resumen .total { font-size: 1.3rem; font-weight: 800; border-top: 2px solid var(--musgo); padding-top: .5rem; }
+.form-compra { display: grid; gap: .75rem; }
+.form-compra label { display: grid; gap: .25rem; font-weight: 600; font-size: .9rem; }
+
+.vacio, #cargando { color: #4a5a50; }
+.error { background: #f6e3e3; color: var(--error); padding: .9rem 1rem; border-radius: 8px; }
+
+@media (max-width: 900px) {
+  .contenedor { grid-template-columns: 1fr; }
+  .panel { position: static; }
+}

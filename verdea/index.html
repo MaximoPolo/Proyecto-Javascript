@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verdea · Vivero online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.css">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <h1>Verdea</h1>
+    <p>Plantas, macetas y todo para cuidarlas.</p>
+    <span class="insignia">Carrito: <strong id="contador-carrito">0</strong></span>
+  </header>
+
+  <main class="contenedor">
+    <section aria-labelledby="titulo-catalogo">
+      <h2 id="titulo-catalogo">Catálogo</h2>
+      <div class="herramientas">
+        <div id="filtros" class="filtros" role="group" aria-label="Filtrar por categoría"></div>
+        <input id="buscador" type="search" placeholder="Buscar por nombre o descripción" aria-label="Buscar productos">
+      </div>
+      <p id="cargando">Cargando catálogo…</p>
+      <p id="error-carga" class="error" role="alert" hidden></p>
+      <div id="catalogo" class="catalogo"></div>
+    </section>
+
+    <aside class="panel" aria-labelledby="titulo-carrito">
+      <h2 id="titulo-carrito">Tu carrito</h2>
+      <ul id="carrito-items" class="lista-carrito"></ul>
+
+      <form id="form-cupon" class="fila">
+        <input id="input-cupon" type="text" placeholder="Cupón (probá VERDE10)" aria-label="Código de cupón" required>
+        <button class="boton secundario" type="submit">Aplicar</button>
+      </form>
+
+      <div id="resumen" class="resumen"></div>
+
+      <form id="form-compra" class="form-compra">
+        <label>Nombre completo<input name="nombre" type="text" required minlength="3"></label>
+        <label>Email<input name="email" type="email" required></label>
+        <button class="boton grande" type="submit">Confirmar compra</button>
+      </form>
+      <button id="boton-vaciar" class="enlace" type="button">Vaciar carrito</button>
+    </aside>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.all.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

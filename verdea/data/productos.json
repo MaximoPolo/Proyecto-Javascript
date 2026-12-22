@@ -1,0 +1,12 @@
+[
+  { "id": 1, "nombre": "Monstera deliciosa", "categoria": "plantas", "precio": 18500, "stock": 8, "descripcion": "Hojas grandes con aberturas, ideal para interior luminoso." },
+  { "id": 2, "nombre": "Potus", "categoria": "plantas", "precio": 6200, "stock": 15, "descripcion": "Resistente y colgante, perfecta para principiantes." },
+  { "id": 3, "nombre": "Sansevieria", "categoria": "plantas", "precio": 9800, "stock": 10, "descripcion": "Casi no pide riego y tolera poca luz." },
+  { "id": 4, "nombre": "Ficus lyrata", "categoria": "plantas", "precio": 32000, "stock": 3, "descripcion": "Planta de living con hojas en forma de violín." },
+  { "id": 5, "nombre": "Maceta de cerámica M", "categoria": "macetas", "precio": 7400, "stock": 12, "descripcion": "Esmaltada, 18 cm de diámetro, con plato." },
+  { "id": 6, "nombre": "Maceta de barro L", "categoria": "macetas", "precio": 5600, "stock": 20, "descripcion": "Barro cocido, 25 cm, con drenaje." },
+  { "id": 7, "nombre": "Maceta colgante", "categoria": "macetas", "precio": 8900, "stock": 6, "descripcion": "Con soga de algodón y gancho de pared." },
+  { "id": 8, "nombre": "Regadera de acero", "categoria": "accesorios", "precio": 11200, "stock": 7, "descripcion": "Pico largo, 1,5 litros, para riego preciso." },
+  { "id": 9, "nombre": "Sustrato universal 5 L", "categoria": "accesorios", "precio": 4300, "stock": 25, "descripcion": "Mezcla aireada con perlita y humus." },
+  { "id": 10, "nombre": "Kit de podado", "categoria": "accesorios", "precio": 13700, "stock": 0, "descripcion": "Tijera, pulverizador y guantes." }
+]
